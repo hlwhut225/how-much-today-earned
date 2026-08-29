@@ -50,10 +50,10 @@
 
 **Files:** `src/lib/storage.ts`、`src/lib/storage.test.ts`、`src/components/SetupForm.tsx`、`src/components/SetupForm.test.tsx`、`src/App.tsx`。
 
-- [ ] 先测试设置保存、存储不可用降级、表单校验和有效提交。
-- [ ] 实现读取/保存设置与包含三种收入模式的表单。
-- [ ] 运行测试，确认通过。
-- [ ] 提交：`feat: save local earnings settings`。
+- [x] 先测试设置保存、存储不可用降级、表单校验和有效提交。
+- [x] 实现读取/保存设置与包含三种收入模式的表单。
+- [x] 运行测试，确认通过。
+- [x] 提交：`feat: save local earnings settings`。
 
 ### Task 4: 实现实时仪表盘和当天控制
 
