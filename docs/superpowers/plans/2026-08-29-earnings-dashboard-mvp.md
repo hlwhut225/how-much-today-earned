@@ -32,43 +32,43 @@
 
 **Files:** `package.json`、`vite.config.ts`、`tsconfig.json`、`index.html`、`src/main.tsx`、`src/App.tsx`、`src/styles.css`、测试配置。
 
-- [ ] 先为 `App` 写一个渲染“今天赚了多少？”标题的失败测试。
-- [ ] 用 Vite、React、TypeScript、Vitest 和 React Testing Library 创建最小项目。
-- [ ] 运行该测试与生产构建，确认通过。
-- [ ] 提交：`chore: scaffold earnings dashboard`。
+- [x] 先为 `App` 写一个渲染“今天赚了多少？”标题的失败测试。
+- [x] 用 Vite、React、TypeScript、Vitest 和 React Testing Library 创建最小项目。
+- [x] 运行该测试与生产构建，确认通过。
+- [x] 提交：`chore: scaffold earnings dashboard`。
 
 ### Task 2: 实现并测试确定性的收入计算
 
 **Files:** `src/types.ts`、`src/lib/earnings.ts`、`src/lib/earnings.test.ts`。
 
-- [ ] 先写时薪、日薪、月薪、迟打开、午休、上下班边界、无效班次和货币格式化的失败测试。
-- [ ] 实现 `calculateEarnings(settings, now)`、`validateSettings(settings)` 和 `formatMoney(amount, currency, locale)`。
-- [ ] 运行计算测试，确认通过。
-- [ ] 提交：`feat: add deterministic earnings calculation`。
+- [x] 先写时薪、日薪、月薪、迟打开、午休、上下班边界、无效班次和货币格式化的失败测试。
+- [x] 实现 `calculateEarnings(settings, now)`、`validateSettings(settings)` 和 `formatMoney(amount, currency, locale)`。
+- [x] 运行计算测试，确认通过。
+- [x] 提交：`feat: add deterministic earnings calculation`。
 
 ### Task 3: 实现本地设置与表单
 
 **Files:** `src/lib/storage.ts`、`src/lib/storage.test.ts`、`src/components/SetupForm.tsx`、`src/components/SetupForm.test.tsx`、`src/App.tsx`。
 
-- [ ] 先测试设置保存、存储不可用降级、表单校验和有效提交。
-- [ ] 实现读取/保存设置与包含三种收入模式的表单。
-- [ ] 运行测试，确认通过。
-- [ ] 提交：`feat: save local earnings settings`。
+- [x] 先测试设置保存、存储不可用降级、表单校验和有效提交。
+- [x] 实现读取/保存设置与包含三种收入模式的表单。
+- [x] 运行测试，确认通过。
+- [x] 提交：`feat: save local earnings settings`。
 
 ### Task 4: 实现实时仪表盘和当天控制
 
 **Files:** `src/hooks/useDashboardClock.ts`、`src/components/EarningsDashboard.tsx`、相关组件测试、`src/App.tsx`。
 
-- [ ] 先测试金额、已计薪时长、预计全天收入、迟打开与开始/暂停/结束控制。
-- [ ] 实现按墙上时间重新计算的时钟，监听 `visibilitychange` 和 `focus`。
-- [ ] 实现仪表盘；运行完整测试。
-- [ ] 提交：`feat: show real-time local earnings dashboard`。
+- [x] 先测试金额、已计薪时长、预计全天收入、迟打开与开始/暂停/结束控制。
+- [x] 实现按墙上时间重新计算的时钟，监听 `visibilitychange` 和 `focus`。
+- [x] 实现仪表盘；运行完整测试。
+- [x] 提交：`feat: show real-time local earnings dashboard`。
 
 ### Task 5: 实现钱包反馈、响应式样式与发布验证
 
 **Files:** `src/components/WalletReward.tsx`、`src/styles.css`、仪表盘测试、`README.md`。
 
-- [ ] 先测试五分钟结算、不到五分钟不触发、减少动态效果仍保留文字反馈。
-- [ ] 实现展示专用钱包和 CSS 动效；添加移动优先布局与无障碍标签。
-- [ ] 写运行说明；运行 `npm test && npm run build`，并手动验证设置、午休、时区、刷新与窄屏。
-- [ ] 提交：`feat: polish local earnings dashboard mvp`。
+- [x] 先测试五分钟结算、不到五分钟不触发、减少动态效果仍保留文字反馈。
+- [x] 实现展示专用钱包和 CSS 动效；添加移动优先布局与无障碍标签。
+- [x] 写运行说明；运行 `npm test && npm run build`，并手动验证设置、午休、时区、刷新与窄屏。
+- [x] 提交：`feat: polish local earnings dashboard mvp`。
