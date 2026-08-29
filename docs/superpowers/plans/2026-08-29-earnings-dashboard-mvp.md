@@ -41,10 +41,10 @@
 
 **Files:** `src/types.ts`、`src/lib/earnings.ts`、`src/lib/earnings.test.ts`。
 
-- [ ] 先写时薪、日薪、月薪、迟打开、午休、上下班边界、无效班次和货币格式化的失败测试。
-- [ ] 实现 `calculateEarnings(settings, now)`、`validateSettings(settings)` 和 `formatMoney(amount, currency, locale)`。
-- [ ] 运行计算测试，确认通过。
-- [ ] 提交：`feat: add deterministic earnings calculation`。
+- [x] 先写时薪、日薪、月薪、迟打开、午休、上下班边界、无效班次和货币格式化的失败测试。
+- [x] 实现 `calculateEarnings(settings, now)`、`validateSettings(settings)` 和 `formatMoney(amount, currency, locale)`。
+- [x] 运行计算测试，确认通过。
+- [x] 提交：`feat: add deterministic earnings calculation`。
 
 ### Task 3: 实现本地设置与表单
 
