@@ -32,10 +32,10 @@
 
 **Files:** `package.json`、`vite.config.ts`、`tsconfig.json`、`index.html`、`src/main.tsx`、`src/App.tsx`、`src/styles.css`、测试配置。
 
-- [ ] 先为 `App` 写一个渲染“今天赚了多少？”标题的失败测试。
-- [ ] 用 Vite、React、TypeScript、Vitest 和 React Testing Library 创建最小项目。
-- [ ] 运行该测试与生产构建，确认通过。
-- [ ] 提交：`chore: scaffold earnings dashboard`。
+- [x] 先为 `App` 写一个渲染“今天赚了多少？”标题的失败测试。
+- [x] 用 Vite、React、TypeScript、Vitest 和 React Testing Library 创建最小项目。
+- [x] 运行该测试与生产构建，确认通过。
+- [x] 提交：`chore: scaffold earnings dashboard`。
 
 ### Task 2: 实现并测试确定性的收入计算
 
