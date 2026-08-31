@@ -5,6 +5,6 @@ test('submits a valid hourly configuration', () => {
   const onSave = vi.fn();
   render(<SetupForm onSave={onSave} />);
   fireEvent.change(screen.getByLabelText('收入金额'), { target: { value: '30' } });
-  fireEvent.click(screen.getByRole('button', { name: '开始计算' }));
+  fireEvent.click(screen.getByRole('button', { name: '应用设置' }));
   expect(onSave).toHaveBeenCalledWith(expect.objectContaining({ amount: 30, payType: 'hourly' }));
 });
