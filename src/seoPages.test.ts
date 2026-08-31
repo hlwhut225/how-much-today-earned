@@ -18,4 +18,23 @@ describe('SEO entry documents', () => {
     expect(home).not.toContain('/src/main.tsx');
     expect(home).not.toContain('id="root"');
   });
+
+  const publicPages = [
+    ['index.html', 'See what you have earned today, minute by minute.'],
+    ['hourly-wage-calculator/index.html', 'Hourly Wage Calculator'],
+    ['daily-pay-calculator/index.html', 'Daily Pay Calculator'],
+    ['monthly-salary-calculator/index.html', 'Monthly Salary Calculator'],
+  ] as const;
+
+  test.each(publicPages)('%s includes search-ready content', (path, heading) => {
+    const page = readPage(path);
+
+    expect(page).toContain('<html lang="en">');
+    expect(page).toContain('name="description"');
+    expect(page).toContain(`<h1>${heading}</h1>`);
+    expect(page).toContain('href="/app/"');
+    expect(page).toContain('href="/hourly-wage-calculator/"');
+    expect(page).toContain('href="/daily-pay-calculator/"');
+    expect(page).toContain('href="/monthly-salary-calculator/"');
+  });
 });

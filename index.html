@@ -4,13 +4,42 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="See what you have earned today, minute by minute, with a private local wage calculator." />
+    <meta property="og:title" content="How Much Did I Earn Today?" />
+    <meta property="og:description" content="A private, minute-by-minute wage calculator for your workday." />
     <title>How Much Did I Earn Today? | Minute-by-Minute Pay Calculator</title>
+    <link rel="stylesheet" href="/src/styles.css" />
   </head>
-  <body>
+  <body class="marketing-page">
+    <header class="site-header">
+      <a class="brand" href="/">Earn Today</a>
+      <nav aria-label="Wage calculators">
+        <a href="/hourly-wage-calculator/">Hourly</a>
+        <a href="/daily-pay-calculator/">Daily</a>
+        <a href="/monthly-salary-calculator/">Monthly</a>
+      </nav>
+    </header>
     <main>
-      <h1>See what you have earned today, minute by minute.</h1>
-      <p>Set your work schedule and pay once, then watch your earnings grow in your own browser.</p>
-      <a href="/app/">Open the calculator</a>
+      <section class="marketing-hero">
+        <p class="eyebrow">YOUR WORKDAY, MADE VISIBLE</p>
+        <h1>See what you have earned today, minute by minute.</h1>
+        <p>Set your pay and schedule once. Your private dashboard shows the value of every working minute, even when you open it after your day has started.</p>
+        <a class="calculator-link" href="/app/">Open the calculator</a>
+      </section>
+      <section class="content-section">
+        <h2>One simple view of today’s pay</h2>
+        <p>Use an hourly wage, daily pay, or monthly salary. Choose USD, GBP, EUR, or another supported currency, set your start and finish times, and include a fixed break. Everything stays in your browser.</p>
+        <div class="link-grid">
+          <a href="/hourly-wage-calculator/"><strong>Hourly wage</strong><span>Turn each paid minute into a clear number.</span></a>
+          <a href="/daily-pay-calculator/"><strong>Daily pay</strong><span>Spread a day rate across your actual paid hours.</span></a>
+          <a href="/monthly-salary-calculator/"><strong>Monthly salary</strong><span>Understand the hourly value behind a monthly salary.</span></a>
+        </div>
+      </section>
+      <section class="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details><summary>Does it keep counting if I open the tool late?</summary><p>Yes. It calculates from your scheduled start time in your selected time zone, not only from the moment you opened the page.</p></details>
+        <details><summary>Where is my salary information stored?</summary><p>Only in your current browser. This tool does not ask you to create an account or upload your pay information.</p></details>
+      </section>
     </main>
+    <footer class="site-footer">A private local tool for seeing today’s work in real time.</footer>
   </body>
 </html>
