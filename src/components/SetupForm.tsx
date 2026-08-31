@@ -25,5 +25,25 @@ export function SetupForm({ initialSettings, onSave }: SetupFormProps) {
     if (validationErrors.length === 0) { onSave(settings); setIsExpanded(false); }
   }
 
-  return <form className="setup-form" onSubmit={submit}><div className="settings-heading"><div><p id="settings-title">收入设置</p><h1>今天赚了多少？</h1></div>{initialSettings && <button type="button" onClick={() => setIsExpanded((value) => !value)}>{isExpanded ? '收起设置' : '编辑设置'}</button>}</div>{!isExpanded && <p className="settings-summary">{kind} · {currency} {amount} · {startTime}–{endTime}</p>}{isExpanded && <div className="settings-fields"><label>收入类型<select value={payType} onChange={(event) => setPayType(event.target.value as PayType)}><option value="hourly">时薪</option><option value="daily">日薪</option><option value="monthly">月薪</option></select></label><label>收入金额<input aria-label="收入金额" type="number" min="0" value={amount} onChange={(event) => setAmount(event.target.value)} /></label><label>币种<input value={currency} onChange={(event) => setCurrency(event.target.value.toUpperCase())} /></label><label>上班时间<input type="time" value={startTime} onChange={(event) => setStartTime(event.target.value)} /></label><label>下班时间<input type="time" value={endTime} onChange={(event) => setEndTime(event.target.value)} /></label><label>休息分钟<input type="number" min="0" value={breakMinutes} onChange={(event) => setBreakMinutes(event.target.value)} /></label>{payType === 'monthly' && <label>每周工作天数<input type="number" min="1" max="7" value={workDays} onChange={(event) => setWorkDays(event.target.value)} /></label>}<p className="timezone">时区：{timeZone}</p>{errors.map((error) => <p key={error} role="alert">{error}</p>)}<button className="apply-settings" type="submit">应用设置</button></div>}</form>;
+  return (
+    <form className="setup-form" onSubmit={submit}>
+      <div className="settings-heading">
+        <h1>今天赚了多少？</h1>
+        {initialSettings && <button type="button" onClick={() => setIsExpanded((value) => !value)}>{isExpanded ? '收起' : '修改'}</button>}
+      </div>
+      {!isExpanded && <p className="settings-summary">{kind} · {currency} {amount} · {startTime}–{endTime}</p>}
+      {isExpanded && <div className="settings-fields">
+        <label>收入类型<select value={payType} onChange={(event) => setPayType(event.target.value as PayType)}><option value="hourly">时薪</option><option value="daily">日薪</option><option value="monthly">月薪</option></select></label>
+        <label>收入金额<input aria-label="收入金额" type="number" min="0" value={amount} onChange={(event) => setAmount(event.target.value)} /></label>
+        <label>币种<input value={currency} onChange={(event) => setCurrency(event.target.value.toUpperCase())} /></label>
+        <label>上班时间<input type="time" value={startTime} onChange={(event) => setStartTime(event.target.value)} /></label>
+        <label>下班时间<input type="time" value={endTime} onChange={(event) => setEndTime(event.target.value)} /></label>
+        <label>休息分钟<input type="number" min="0" value={breakMinutes} onChange={(event) => setBreakMinutes(event.target.value)} /></label>
+        {payType === 'monthly' && <label>每周工作天数<input type="number" min="1" max="7" value={workDays} onChange={(event) => setWorkDays(event.target.value)} /></label>}
+        <p className="timezone">时区：{timeZone}</p>
+        {errors.map((error) => <p key={error} role="alert">{error}</p>)}
+        <button className="apply-settings" type="submit">应用设置</button>
+      </div>}
+    </form>
+  );
 }
